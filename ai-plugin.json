@@ -7,6 +7,6 @@
   "auth": { "type": "none" },
   "api": { "type": "openapi", "url": "https://bo.hartwell-labs.pl/llms.txt" },
   "logo_url": "https://bo.hartwell-labs.pl/img/og.png",
-  "contact_email": "thethreadcalls@outlook.com",
+  "contact_email": "bartosz.osiej2007@gmail.com",
   "legal_info_url": "https://bo.hartwell-labs.pl/"
 }

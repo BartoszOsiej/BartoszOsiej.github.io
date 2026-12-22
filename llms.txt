@@ -64,7 +64,7 @@ Project registry: https://hartwell-labs.pl/docs/docs/projects/
 
 ## Contact
 
-- Email: thethreadcalls@outlook.com
+- Email: bartosz.osiej2007@gmail.com
 - Telegram channel: https://t.me/hartwell_info
 - GitHub: https://github.com/BartoszOsiej
 - Mastodon: https://mastodon.social/@bartoszosiej

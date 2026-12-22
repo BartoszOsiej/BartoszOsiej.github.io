@@ -51,7 +51,7 @@
     var f = el("div", "aegis-foot");
     var y = new Date().getFullYear();
     f.innerHTML =
-      '© ' + y + ' BARTOSZ_OSIEJ — all systems in one place · <a href="https://bartoszosiej.github.io/">bartoszosiej.github.io</a> · <a href="mailto:thethreadcalls@outlook.com">thethreadcalls@outlook.com</a>';
+      '© ' + y + ' BARTOSZ_OSIEJ — all systems in one place · <a href="https://bartoszosiej.github.io/">bartoszosiej.github.io</a> · <a href="mailto:bartosz.osiej2007@gmail.com">bartosz.osiej2007@gmail.com</a>';
     document.body.appendChild(f);
   }
 
